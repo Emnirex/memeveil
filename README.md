@@ -1,5 +1,7 @@
 # MemeVeil
 
+**Live demo (BSC testnet):** https://memeveil.vercel.app · **Repo:** https://github.com/Emnirex/memeveil
+
 **Private moves. Public proof.** Sealed, verifiable memecoin trade intents on BNB Smart Chain.
 
 Built for the **BNB Privacy Hackathon** (HackQuest), track **Four.meme: Private Moves, Public Memes**.
