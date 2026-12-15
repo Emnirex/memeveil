@@ -1,0 +1,14 @@
+{
+  "chainId": 97,
+  "network": "bscTestnet",
+  "deployer": "0xB702B0Ee8c80E43279eC930C64d3164b405031bD",
+  "testUSD": "0x756E4c3DD143d162Ab3A296C4feCE0D901C0dF89",
+  "market": "0xf0130fA5CF25edE07B69a14938D1d1Fe8258c1f0",
+  "memeToken": "0x58477C28B88aebDFD9d2E8cC061066D2aE3412d0",
+  "veilBatch": "0xcA8860CEc189099ee895E0a0bFd6D198a5b7b034",
+  "deployBlock": 148602545,
+  "commitSeconds": 90,
+  "revealSeconds": 60,
+  "bond": "5",
+  "deployedAt": "2026-12-15T10:22:47.646Z"
+}

@@ -1,0 +1,24 @@
+{
+  "batch": "2",
+  "index": "0",
+  "txs": [
+    {
+      "label": "commit sealed BUY 20 tUSD in batch 2",
+      "hash": "0xb7a9b8f24bf1467799d9f0f50eef7529d9c654c41537ce3324096c430063d511",
+      "status": 1,
+      "block": 148603364
+    },
+    {
+      "label": "reveal",
+      "hash": "0xd02d292d7f9b7b4078eb3a814721a8ff5562908e190d2c8eb356c6a723e26629",
+      "status": 1,
+      "block": 148603493
+    },
+    {
+      "label": "settle batch 2",
+      "hash": "0x0ea15c470b5e2b84d9914453979c26d2ec52822f991a1b2153272a1a7538c46f",
+      "status": 1,
+      "block": 148603633
+    }
+  ]
+}

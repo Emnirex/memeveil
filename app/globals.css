@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #f4f3f8;
+  --color-bg: #07070b;
+  --color-panel: #0f0f16;
+  --color-panel2: #161621;
+  --color-line: #262636;
+  --color-muted: #a3a2b8;
+  --color-dim: #6c6b82;
+  --color-bnb: #f0b90b;
+  --color-veil: #a78bfa;
+  --color-ok: #34d399;
+  --color-bad: #fb7185;
+  --color-warn: #fbbf24;
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+html { color-scheme: dark; }
+body {
+  background:
+    radial-gradient(900px 460px at 85% -10%, rgba(167, 139, 250, 0.16), transparent 60%),
+    radial-gradient(700px 380px at -10% 0%, rgba(240, 185, 11, 0.09), transparent 60%),
+    var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+::selection { background: rgba(167, 139, 250, 0.35); }
+.card { background: color-mix(in srgb, var(--color-panel) 92%, transparent); border: 1px solid var(--color-line); border-radius: 18px; }
+.btn { border-radius: 12px; padding: 0.6rem 1rem; font-weight: 600; font-size: 0.9rem; transition: all .15s; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn-primary { background: var(--color-bnb); color: #111; }
+.btn-primary:hover:not(:disabled) { filter: brightness(1.08); }
+.btn-veil { background: var(--color-veil); color: #0b0716; }
+.btn-veil:hover:not(:disabled) { filter: brightness(1.08); }
+.btn-ghost { background: var(--color-panel2); border: 1px solid var(--color-line); color: var(--color-ink); }
+.btn-ghost:hover:not(:disabled) { border-color: var(--color-veil); }
+.input { width: 100%; background: var(--color-panel2); border: 1px solid var(--color-line); border-radius: 12px; padding: 0.6rem 0.8rem; font-family: var(--font-mono); font-size: 0.9rem; outline: none; }
+.input:focus { border-color: var(--color-veil); }
+.chip { font-size: 0.7rem; padding: 0.15rem 0.5rem; border-radius: 999px; font-weight: 600; letter-spacing: .02em; }
+.mono { font-family: var(--font-mono); }
+@keyframes shimmer { 0% { background-position: -200px 0 } 100% { background-position: 200px 0 } }
+.sealed { background: linear-gradient(90deg, rgba(167,139,250,.08), rgba(167,139,250,.28), rgba(167,139,250,.08)); background-size: 400px 100%; animation: shimmer 2.4s linear infinite; }
